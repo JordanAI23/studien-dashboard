@@ -3,3 +3,6 @@
 _entwurf/
 test.json
 Entwurf/
+fortschritt.json
+__pycache__/
+*.puml
