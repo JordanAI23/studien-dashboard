@@ -1,8 +1,4 @@
 .idea/
 .venv/
-_entwurf/
-test.json
-Entwurf/
-fortschritt.json
 __pycache__/
-*.puml
+fortschritt.json
