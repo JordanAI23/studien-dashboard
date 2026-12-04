@@ -24,8 +24,14 @@ class Modulbelegung:
         return self._note
 
     def bearbeiten(self, status, note=None):
+        def bearbeiten(self, status, note=None):
+            """Ändert Status und Note nach Prüfung der Regeln.
+
+            Eine Note gibt es nur bei BESTANDEN und nur zwischen 1,0 und 4,0.
+            Verstoß --> ValueError ausgelöst, das Objekt bleibt unverändert.
+            """
         if not isinstance(status, Status):
-            raise ValueError("Ungültige Status")
+            raise ValueError("Ungültiger Status")
 
         if note is not None:
             if status != Status.BESTANDEN:
