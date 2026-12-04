@@ -25,4 +25,3 @@ class Semester:
             summe += modul.ects
         return summe
 
-    ## !!! innen: mit Unterstrich (_module
