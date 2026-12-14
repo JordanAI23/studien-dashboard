@@ -30,4 +30,3 @@ class Abschluss(Enum):
     """Abschlussart eines Studiengangs."""
     BACHELOR = "Bachelor"
     MASTER = "Master"
-

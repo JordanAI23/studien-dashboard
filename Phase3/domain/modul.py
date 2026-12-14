@@ -1,5 +1,3 @@
-
-
 class Modul:
     """Ein Modul aus dem Studienablaufplan."""
 
@@ -19,6 +17,3 @@ class Modul:
     @property
     def pruefungsform(self):
         return self._pruefungsform
-
-
-

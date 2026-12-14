@@ -39,5 +39,3 @@ class Studiengang:
     def regelstudienzeit_monate(self):
         """Wert im Zeitmodell (36, 48 oder 72)."""
         return self._zeitmodell.value
-
-

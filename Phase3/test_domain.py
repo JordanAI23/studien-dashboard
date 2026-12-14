@@ -1,6 +1,6 @@
 """Test der Entity-Klassen der Domain-Schicht.
 
-Prüft je Klasse das Kernverhalte:
+Prüft je Klasse das Kernverhalten:
 1. Modul: Werte lesen, Schreibschutz (AttributeError)
 2. Modulbelegung: bearbeiten() übernimmt gültige, lehnt ungültige Eingaben ab
 3. Semester: Aggregation, summe_ects wird berechnet
@@ -73,4 +73,3 @@ print(jordan.name, "studiert", jordan.studiengang.bezeichnung)
 print("Belegungen:", len(jordan.belegungen))
 erste = jordan.belegungen[0]
 print(erste.modul.titel, erste.status.name, erste.note)
-

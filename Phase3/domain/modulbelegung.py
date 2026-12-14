@@ -1,5 +1,3 @@
-
-
 from domain.enums import Status
 
 

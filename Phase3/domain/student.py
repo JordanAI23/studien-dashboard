@@ -2,7 +2,7 @@ from domain.modulbelegung import Modulbelegung
 
 
 class Student:
-    """Ein Student; kennt seinen Studiengang und erzeugt seine Modulbelegungen selbst"""
+    """Ein Student, kennt seinen Studiengang, erzeugt seine Belegungen."""
 
     def __init__(self, name, startdatum, zielnote, studiengang):
         self._name = name
@@ -10,7 +10,6 @@ class Student:
         self._zielnote = zielnote
         self._studiengang = studiengang
         self._belegungen = []
-
 
     @property
     def name(self):
@@ -36,4 +35,3 @@ class Student:
         """Komposition: Die Belegung wird hier erzeugt."""
         belegung = Modulbelegung(modul)
         self._belegungen.append(belegung)
-

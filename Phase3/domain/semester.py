@@ -24,4 +24,3 @@ class Semester:
         for modul in self._module:
             summe += modul.ects
         return summe
-
