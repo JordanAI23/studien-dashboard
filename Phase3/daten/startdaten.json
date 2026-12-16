@@ -1,0 +1,275 @@
+{
+  "name": "Jordan Eichstädt IU14165579 ",
+  "startdatum": "2026-08-01",
+  "zielnote": 2.0,
+  "studiengang": {
+    "bezeichnung": "B.Sc. Angewandte Künstliche Intelligenz",
+    "abschluss": "BACHELOR",
+    "zeitmodell": "VOLLZEIT",
+    "gesamt_ects": 180,
+
+    "semester": [
+      {
+        "nummer": 1,
+        "module": [
+          {
+            "titel": "Artificial Intelligence",
+            "ects": 5,
+            "pruefungsform": "KLAUSUR",
+            "status": "OFFEN",
+            "note": null
+          },
+          {
+            "titel": "Einführung in die Programmierung mit Python",
+            "ects": 5,
+            "pruefungsform": "KLAUSUR",
+            "status": "OFFEN",
+            "note": null
+          },
+          {
+            "titel": "Mathematik: Analysis",
+            "ects": 5,
+            "pruefungsform": "KLAUSUR",
+            "status": "OFFEN" ,
+            "note": null
+          },
+          {
+            "titel": "Einführung in das wissenschaftliche Arbeiten für IT und Technik",
+            "ects": 5,
+            "pruefungsform": "ADVANCED_WORKBOOK",
+            "status": "OFFEN" ,
+            "note": null
+          },
+          {
+            "titel": "Projekt: Objektorientierte und funktionale Programmierung mit Python",
+            "ects": 5,
+            "pruefungsform": "PORTFOLIO",
+            "status": "OFFEN" ,
+            "note": null
+          },
+          {
+            "titel": "Projekt: AI Fluency - Einführung in die generative KI",
+            "ects" : 5,
+            "pruefungsform": "PORTFOLIO",
+            "status": "OFFEN",
+            "note": null
+          }
+        ]
+      },
+      {
+        "nummer": 2,
+        "module": [
+          {
+            "titel": "Mathematik: Lineare Algebra",
+            "ects": 5,
+            "pruefungsform": "KLAUSUR",
+            "status": "OFFEN",
+            "note": null
+          },
+          {
+            "titel": "Statistik-Wahrscheinlichkeit und deskriptive Statistik",
+            "ects": 5,
+            "pruefungsform": "ADVANCED_WORKBOOK",
+            "status": "OFFEN",
+            "note": null
+          },
+          {
+            "titel": "Statistik-Induktive Statistik",
+            "ects": 5,
+            "pruefungsform": "KLAUSUR",
+            "status": "OFFEN" ,
+            "note": null
+          },
+          {
+            "titel": "Einführung in NLP",
+            "ects": 5,
+            "pruefungsform": "KLAUSUR",
+            "status": "OFFEN" ,
+            "note": null
+          },
+          {
+            "titel": "Projekt: NLP",
+            "ects": 5,
+            "pruefungsform": "PROJEKTBERICHT",
+            "status": "OFFEN" ,
+            "note": null
+          },
+          {
+            "titel": "WAHLPFLICHTBEREICH D",
+            "ects": 5,
+            "pruefungsform": "NOCH_OFFEN",
+            "status": "OFFEN",
+            "note": null
+          }
+        ]
+      },
+      {
+        "nummer": 3,
+        "module": [
+          {
+            "titel": "Maschinelles Lernen-Supervised Learning",
+            "ects": 5,
+            "pruefungsform": "KLAUSUR",
+            "status": "OFFEN",
+            "note": null
+          },
+          {
+            "titel": "Maschinelles Lernen-Unsupervised Learning und Feature Engineering",
+            "ects": 5,
+            "pruefungsform": "FALLSTUDIE",
+            "status": "OFFEN",
+            "note": null
+          },
+          {
+            "titel": "Neuronale Netze und Deep Learning",
+            "ects": 5,
+            "pruefungsform": "FACHPRAESENTATION",
+            "status": "OFFEN" ,
+            "note": null
+          },
+          {
+            "titel": "Einführung in Computer Vision",
+            "ects": 5,
+            "pruefungsform": "KLAUSUR",
+            "status": "OFFEN" ,
+            "note": null
+          },
+          {
+            "titel": "Projekt: Computer Vision",
+            "ects": 5,
+            "pruefungsform": "PROJEKTBERICHT",
+            "status": "OFFEN" ,
+            "note": null
+          },
+          {
+            "titel": "WAHLPFLICHTBEREICH D",
+            "ects": 5,
+            "pruefungsform": "NOCH_OFFEN",
+            "status": "OFFEN",
+            "note": null
+          }
+        ]
+      },
+      {
+        "nummer": 4,
+        "module": [
+          {
+            "titel": "Einführung in das Reinforcement Learning",
+            "ects": 5,
+            "pruefungsform": "KLAUSUR",
+            "status": "OFFEN",
+            "note": null
+          },
+          {
+            "titel": "Einführung in Datenschutz und IT-Sicherheit",
+            "ects": 5,
+            "pruefungsform": "KLAUSUR",
+            "status": "OFFEN",
+            "note": null
+          },
+          {
+            "titel": "Cloud Computing",
+            "ects": 5,
+            "pruefungsform": "KLAUSUR",
+            "status": "OFFEN" ,
+            "note": null
+          },
+          {
+            "titel": "Seminar: Ethische Innovation",
+            "ects": 5,
+            "pruefungsform": "SEMINARARBEIT",
+            "status": "OFFEN" ,
+            "note": null
+          },
+          {
+            "titel": "Projekt: Cloud Programming",
+            "ects": 5,
+            "pruefungsform": "PORTFOLIO",
+            "status": "OFFEN" ,
+            "note": null
+          },
+          {
+            "titel": "WAHLPFLICHTBEREICH D",
+            "ects": 5,
+            "pruefungsform": "NOCH_OFFEN",
+            "status": "OFFEN",
+            "note": null
+          }
+        ]
+      },
+      {
+        "nummer": 5,
+        "module": [
+          {
+            "titel": "Projekt: Edge AI",
+            "ects": 5,
+            "pruefungsform": "PROJEKTBERICHT",
+            "status": "OFFEN",
+            "note": null
+          },
+          {
+            "titel": "WAHLPFLICHTBEREICH A",
+            "ects": 10,
+            "pruefungsform": "NOCH_OFFEN",
+            "status": "OFFEN",
+            "note": null
+          },
+          {
+            "titel": "WAHLPFLICHTBEREICH B",
+            "ects": 10,
+            "pruefungsform": "NOCH_OFFEN",
+            "status": "OFFEN" ,
+            "note": null
+          },
+          {
+            "titel": "WAHLPFLICHTBEREICH D",
+            "ects": 5,
+            "pruefungsform": "NOCH_OFFEN",
+            "status": "OFFEN" ,
+            "note": null
+          }
+        ]
+      },
+      {
+        "nummer": 6,
+        "module": [
+          {
+            "titel": "WAHLPFLICHTBEREICH C",
+            "ects": 10,
+            "pruefungsform": "NOCH_OFFEN",
+            "status": "OFFEN",
+            "note": null
+          },
+          {
+            "titel": "Model Engineering",
+            "ects": 5,
+            "pruefungsform": "FALLSTUDIE",
+            "status": "OFFEN",
+            "note": null
+          },
+          {
+            "titel": "WAHLPFLICHTBEREICH D",
+            "ects": 5,
+            "pruefungsform": "NOCH_OFFEN",
+            "status": "OFFEN" ,
+            "note": null
+          },
+          {
+            "titel": "Bachelorarbeit",
+            "ects": 9,
+            "pruefungsform": "BACHELORARBEIT",
+            "status": "OFFEN" ,
+            "note": null
+          },
+          {
+            "titel": "Kolloquium",
+            "ects": 1,
+            "pruefungsform": "KOLLOQUIUM",
+            "status": "OFFEN" ,
+            "note": null
+          }
+        ]
+      }
+    ]
+  }
+}
