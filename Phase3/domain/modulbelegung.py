@@ -7,7 +7,7 @@ class Modulbelegung:
     def __init__(self, modul):
         self._modul = modul
         self._status = Status.OFFEN
-        self._note = None
+        self._note = None  # UML [0..1]: None = noch keine Note
 
     @property
     def modul(self):
