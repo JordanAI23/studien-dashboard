@@ -35,7 +35,7 @@ class Modulbelegung:
         if note is not None:
             if status != Status.BESTANDEN:
                 raise ValueError("Eine Note gibt es nur bei BESTANDEN.")
-            if note < 1.0 or note > 4.0:
+            if not 1.0 <= note <= 4.0:
                 raise ValueError("Die Note muss zwischen 1,0 und 4,0 liegen.")
 
         self._status = status
