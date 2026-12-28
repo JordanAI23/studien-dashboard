@@ -20,6 +20,8 @@ in der Regelstudienzeit (36 Monate)
 - Unten: Modultabelle mit einem Reiter je Semester
 - Modul markieren und „Modul bearbeiten“ klicken oder doppelklicken,
   dann Status und Note ändern; Änderungen werden automatisch gespeichert
+- Eine Note gibt es nur bei „bestanden“: Beim Wechsel auf „offen“ oder
+  „eingebucht“ zuerst das Notenfeld leeren, sonst wird die Eingabe abgelehnt
 
 ## Daten
 - `Phase3/daten/startdaten.json`: „Studienplan-Basis“ - Studienablaufplan (33 Module, 180 ECTS), keine Änderung
