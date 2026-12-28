@@ -26,7 +26,7 @@ class Pruefungsform(Enum):
     FALLSTUDIE = "Fallstudie"
     FACHPRAESENTATION = "Fachpräsentation"
     SEMINARARBEIT = "Seminararbeit"
-    # Bachelorarbeit und Kolloquium: laut Studienablaufplan eigene Formen;
+    # Bachelorarbeit und Kolloquium: laut Studienablaufplan eigene Formen
     BACHELORARBEIT = "Bachelorarbeit"
     KOLLOQUIUM = "Kolloquium"
     # NOCH_OFFEN: Wahlpflicht, die Form steht erst nach der Modulwahl fest
