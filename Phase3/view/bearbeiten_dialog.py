@@ -1,3 +1,5 @@
+"""View-Schicht: Dialog zum Bearbeiten von Status und Note."""
+
 import tkinter as tk
 from tkinter import ttk
 

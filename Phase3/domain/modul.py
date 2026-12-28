@@ -1,3 +1,6 @@
+"""Domain-Schicht: Klasse Modul."""
+
+
 class Modul:
     """Ein Modul aus dem Studienablaufplan."""
 

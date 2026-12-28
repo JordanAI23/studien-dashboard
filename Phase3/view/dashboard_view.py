@@ -1,3 +1,5 @@
+"""View-Schicht: Hauptfenster des Studien-Dashboards."""
+
 import tkinter as tk
 from tkinter import ttk
 

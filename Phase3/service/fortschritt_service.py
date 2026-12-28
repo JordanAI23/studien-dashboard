@@ -1,3 +1,5 @@
+"""Service-Schicht: berechnet alle Kennzahlen des Dashboards."""
+
 from datetime import date
 
 from domain.enums import Status
@@ -15,7 +17,7 @@ class FortschrittService:
         return summe
 
     def berechne_notendurchschnitt(self, student):
-        """ECTS-gewichteter Schnitt; None, wenn es noch keine Note gibt."""
+        """Berechnet den ECTS-gewichteten Schnitt; None ohne Note."""
         summe_gewichtet = 0
         summe_ects = 0
         for belegung in student.belegungen:
@@ -28,7 +30,7 @@ class FortschrittService:
         return round(summe_gewichtet / summe_ects, 2)
 
     def berechne_enddatum(self, student):
-        """Startdatum plus Regelstudienzeit in Monaten."""
+        """Berechnet das Enddatum aus Start und Regelstudienzeit."""
         start = student.startdatum
         dauer = student.studiengang.regelstudienzeit_monate
 
@@ -43,7 +45,7 @@ class FortschrittService:
             return date(jahr, monat, 28)
 
     def berechne_restmonate(self, student, stichtag):
-        """Monate bis zum Ende der Regelstudienzeit, mindestens 0."""
+        """Berechnet die Monate bis zum Ende, mindestens 0."""
         start = student.startdatum
         vorbei_monate = ((stichtag.year - start.year) * 12
                          + stichtag.month - start.month)
@@ -54,7 +56,7 @@ class FortschrittService:
         return verbleibende_monate
 
     def berechne_soll_ects(self, student, stichtag):
-        """ECTS, die bis zum Stichtag erreicht sein sollten."""
+        """Berechnet die ECTS, die bis zum Stichtag erreicht sein sollten."""
         start = student.startdatum
         vorbei_monate = ((stichtag.year - start.year) * 12
                          + stichtag.month - start.month)
@@ -69,7 +71,7 @@ class FortschrittService:
         return soll
 
     def ist_im_zeitplan(self, student, stichtag):
-        """True, wenn die erreichten ECTS mindestens dem Soll entsprechen."""
+        """Prüft, ob die erreichten ECTS mindestens dem Soll entsprechen."""
         erreicht = self.berechne_erreichte_ects(student)
         soll = self.berechne_soll_ects(student, stichtag)
         return erreicht >= soll

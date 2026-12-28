@@ -1,3 +1,5 @@
+"""Controller-Schicht: vermittelt zwischen View und den übrigen Schichten."""
+
 from datetime import date
 
 from controller.dashboard_daten import DashboardDaten, ModulZeile
@@ -16,7 +18,6 @@ class DashboardController:
         student = self._student
         service = self._service
         heute = date.today()
-
 
         # Modulzeilen je Semester (Reiter und Kreis brauchen die Nummer)
         module = []
@@ -62,7 +63,7 @@ class DashboardController:
         )
 
     def bearbeite_modul(self, modul_titel, status, note=None):
-        """Ändert eine Belegung und speichert. Fehler --> ValueError."""
+        """Ändert eine Belegung und speichert; Fehler → ValueError."""
         for belegung in self._student.belegungen:
             if belegung.modul.titel == modul_titel:
                 belegung.bearbeiten(status, note)

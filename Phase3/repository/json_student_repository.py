@@ -1,3 +1,5 @@
+"""Repository-Schicht: Speicherung des Studenten als JSON-Datei."""
+
 import json
 import os
 from datetime import date
@@ -16,7 +18,7 @@ class JsonStudentRepository(StudentRepository):
         self._dateipfad = dateipfad
 
     def lade(self):
-        """Lädt fertiges Student-Objekt; None, wenn Datei nicht existiert."""
+        """Lädt den Studenten aus der Datei; None, wenn sie fehlt."""
         if not os.path.exists(self._dateipfad):
             return None
 

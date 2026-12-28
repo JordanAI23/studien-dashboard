@@ -1,3 +1,5 @@
+"""Startpunkt: baut alle Schichten zusammen und startet das Dashboard."""
+
 import os
 
 from controller.dashboard_controller import DashboardController

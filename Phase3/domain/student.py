@@ -1,3 +1,5 @@
+"""Domain-Schicht: Klasse Student (Verwaltung seiner Belegungen)."""
+
 from domain.modulbelegung import Modulbelegung
 
 
@@ -32,6 +34,6 @@ class Student:
         return self._belegungen
 
     def belege(self, modul):
-        """Komposition: Die Belegung wird hier erzeugt."""
+        """Erzeugt eine neue Belegung für das Modul (Komposition)."""
         belegung = Modulbelegung(modul)
         self._belegungen.append(belegung)

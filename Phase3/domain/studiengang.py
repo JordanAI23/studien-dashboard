@@ -1,3 +1,5 @@
+"""Domain-Schicht: Klasse Studiengang (enthält die Semester)."""
+
 from domain.semester import Semester
 
 
@@ -37,5 +39,5 @@ class Studiengang:
 
     @property
     def regelstudienzeit_monate(self):
-        """Wert im Zeitmodell (36, 48 oder 72)."""
+        """Gibt die Regelstudienzeit in Monaten zurück (36, 48 oder 72)."""
         return self._zeitmodell.value

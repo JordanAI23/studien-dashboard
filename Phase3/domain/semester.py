@@ -1,3 +1,6 @@
+"""Domain-Schicht: Klasse Semester (ordnet Module ein)."""
+
+
 class Semester:
     """Ein Semester laut Studienablaufplan."""
 
@@ -14,12 +17,12 @@ class Semester:
         return self._module
 
     def fuege_modul_hinzu(self, modul):
-        """Aggregation: Modul von außen."""
+        """Fügt ein bestehendes Modul hinzu (Aggregation)."""
         self._module.append(modul)
 
     @property
     def summe_ects(self):
-        """Abgeleitet: Summe der ECTS aller Module im Semester."""
+        """Berechnet die Summe der ECTS aller Module (abgeleitet)."""
         summe = 0
         for modul in self._module:
             summe += modul.ects

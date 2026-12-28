@@ -1,3 +1,5 @@
+"""Domain-Schicht: Klasse Modulbelegung (Status und Note eines Moduls)."""
+
 from domain.enums import Status
 
 
@@ -25,7 +27,7 @@ class Modulbelegung:
         """Ändert Status und Note nach Prüfung der Regeln.
 
         Eine Note gibt es nur bei BESTANDEN und nur zwischen 1,0 und 4,0.
-        Verstoß --> ValueError ausgelöst, das Objekt bleibt unverändert.
+        Bei Verstoß → ValueError, das Objekt bleibt unverändert.
         """
         if not isinstance(status, Status):
             raise ValueError("Ungültiger Status")

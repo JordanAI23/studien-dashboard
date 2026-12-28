@@ -1,3 +1,5 @@
+"""Controller-Schicht: DTOs für die Übergabe an die View."""
+
 from dataclasses import dataclass
 from datetime import date
 

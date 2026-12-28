@@ -1,3 +1,5 @@
+"""Repository-Schicht: abstrakte Schnittstelle zum Laden und Speichern."""
+
 from abc import ABC, abstractmethod
 
 
@@ -6,9 +8,8 @@ class StudentRepository(ABC):
 
     @abstractmethod
     def lade(self):
-        """Gibt einen Studenten zurück oder None,
-        wenn nichts gespeichert ist."""
+        """Gibt den Studenten zurück oder None, wenn nichts gespeichert ist."""
 
     @abstractmethod
     def speichere(self, student):
-        """Speichert den Student dauerhaft."""
+        """Speichert den Studenten dauerhaft."""

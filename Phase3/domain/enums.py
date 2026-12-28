@@ -1,3 +1,5 @@
+"""Domain-Schicht: feste Wertelisten (Enums)."""
+
 from enum import Enum
 
 
@@ -24,9 +26,11 @@ class Pruefungsform(Enum):
     FALLSTUDIE = "Fallstudie"
     FACHPRAESENTATION = "Fachpräsentation"
     SEMINARARBEIT = "Seminararbeit"
-    BACHELORARBEIT = "Bachelorarbeit"   # Laut Studienablaufplan eigene Prüfungsform
-    KOLLOQUIUM = "Kolloquium"           # Laut Studienablaufplan eigene Prüfungsform
-    NOCH_OFFEN = "noch offen"           # Wahlpflichtbereich: Prüfungsform steht erst nach der Modulwahl fest
+    # Bachelorarbeit und Kolloquium: laut Studienablaufplan eigene Formen;
+    BACHELORARBEIT = "Bachelorarbeit"
+    KOLLOQUIUM = "Kolloquium"
+    # NOCH_OFFEN: Wahlpflicht, die Form steht erst nach der Modulwahl fest
+    NOCH_OFFEN = "noch offen"
 
 
 class Abschluss(Enum):

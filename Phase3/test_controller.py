@@ -31,7 +31,8 @@ controller.bearbeite_modul("Artificial Intelligence", Status.BESTANDEN, 1.7)
 daten = controller.lade_dashboard_daten()
 erste = daten.module[0]
 print(erste.titel, erste.status.name, erste.note)
-print("Durchschnitt:", daten.notendurchschnitt, "| ECTS:", daten.erreichte_ects)
+print("Durchschnitt:", daten.notendurchschnitt,
+      "| ECTS:", daten.erreichte_ects)
 print("Gespeichert:", os.path.exists("test.json"))
 
 # 3. Ungültige Eingaben
